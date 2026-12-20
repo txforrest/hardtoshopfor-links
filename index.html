@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hard To Shop For | Thoughtful gifts for people & milestones</title>
-<meta name="description" content="Find thoughtful gifts for guys, gals, kids, anniversaries, new mothers, and graduates at every level.">
+<meta name="description" content="Find thoughtful gifts for guys, gals, kids, anniversaries, new mothers, graduates at every level, and pets.">
 <link rel="canonical" href="https://hardtoshopfor.app/">
 <meta property="og:title" content="Hard To Shop For">
-<meta property="og:description" content="Gift guides for guys, gals, kids, anniversaries, new mothers, and every graduation milestone.">
+<meta property="og:description" content="Gift guides for guys, gals, kids, anniversaries, new mothers, every graduation milestone, and pets.">
 <meta property="og:image" content="https://hardtoshopfor.app/img/guys.webp">
 <meta name="theme-color" content="#f3ecdf">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a1f17'/%3E%3Cpath d='M6 14h20v12H6zM4 10h24v5H4zM15 10h2v16h-2z' fill='%23f3ecdf'/%3E%3C/svg%3E">
@@ -36,6 +36,8 @@ main{flex:1}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,1.75rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
 .card{--c:#24432f;--a:#9b2335;position:relative;display:flex;flex-direction:column;background:var(--paper);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:var(--sh-md);transition:transform .2s ease,box-shadow .2s ease}
 .card:hover{transform:translateY(-4px);box-shadow:var(--sh-lg)}
+.card.pets{--c:#285750;--a:#9b2335}
+@media(min-width:901px){.card.pets:last-child{grid-column:2}}
 .card.gal{--c:#4b2340;--a:#a33a55}
 .card.kids{--c:#1f3d6b;--a:#c0412a}
 .card figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--c)}
@@ -100,6 +102,15 @@ footer p{margin:.25rem 0}
     <a class="card occasion mothers" href="/new-mothers/"><figure><img src="img/mothers-meme-complete.webp" alt="A new mother receiving a hot meal and help with laundry" width="1254" height="1254" loading="lazy"></figure><div class="band"><span class="tag">Something for her, too <span class="new-badge">NEW</span></span><h2>New Mothers</h2><p>Comfort, favorite things, and practical help that make her day a little easier.</p><span class="go">Find a gift for her <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
 
     <a class="card occasion graduates" href="/graduates/"><figure><img src="img/graduates-meme-complete.webp" alt="Graduate with moving boxes and a life starter kit still loading" width="1254" height="1254" loading="lazy"></figure><div class="band"><span class="tag">Every finish line counts <span class="new-badge">NEW</span></span><h2>Graduates — All Levels</h2><p>Preschool and kindergarten, elementary, middle school, high school, trades, college, and postgraduate.</p><span class="go">Celebrate their next chapter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="card pets" href="/pets/">
+      <figure><img src="img/pets-hero.webp" alt="Golden retriever and gray tabby cat with a wrapped gift, pet toys and a cozy blanket" width="1200" height="900" loading="lazy"></figure>
+      <div class="band">
+        <span class="tag">For pets &amp; their people</span>
+        <h2>The Hard-to-Shop-For Pets</h2>
+        <p>Dogs, cats, birds, small pets, fish, reptiles and the humans who adore them. Gifts for every kind of companion.</p>
+        <span class="go">Shop for pets <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
   </div>
   <div class="extra">
     <a class="pill" href="https://www.pinterest.com/forrestmmatm/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#bd081c" d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.79-.17-2 .03-2.86l1.18-5s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.42 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.49 1.82 1.78 0 3.15-1.88 3.15-4.6 0-2.4-1.73-4.08-4.2-4.08-2.86 0-4.54 2.15-4.54 4.37 0 .86.33 1.79.75 2.3.08.1.09.18.07.28l-.28 1.13c-.04.18-.15.22-.33.13-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.3-6.06 6.62-6.06 3.47 0 6.17 2.48 6.17 5.79 0 3.45-2.18 6.23-5.2 6.23-1.02 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62A10 10 0 1 0 12 2z"/></svg>Follow on Pinterest</a>
@@ -115,3 +126,4 @@ footer p{margin:.25rem 0}
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
+
